@@ -1,0 +1,53 @@
+.list-holder{
+    display: flex;
+    gap:20px;
+    justify-content: center;
+    /* background-color: aqua; */
+}
+ul {
+  width: 90%;
+  list-style-type: none;
+  /* background-color: aqua;df */
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+  /* padding: 10px; */
+  gap: 10px;
+  /* background-color: mediumvioletred; */
+}
+li {
+  width: 300px;
+  height: 50px;
+  background-color:lightskyblue;
+  color:#fff;
+display: flex;
+align-items: center;
+border-radius: 10px;
+padding: 10px;
+}
+.list-btn{
+    
+    display: flex;
+    gap:20px;
+}
+
+.edit{
+    width:70px;
+    height:50px;
+    color:rgb(255, 254, 254);
+    font-size: 18px;
+    background-color:rgb(8, 110, 40);
+    margin-top: 20px;
+    border: 1px solid lightskyblue;
+
+}
+.del{
+    width:70px;
+    height:50px;
+    color:rgb(255, 254, 254);
+    font-size: 18px;
+    background-color:rgb(145, 32, 12);
+    margin-top: 20px;
+    border: 1px solid lightskyblue;
+
+}
